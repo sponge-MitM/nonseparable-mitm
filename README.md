@@ -12,8 +12,7 @@ Code for the conditional non-separable meet-in-the-middle framework on Ascon, ac
 
 ## Requirements
 
-- Python 3.11 or newer, standard library only, for the relation search.
-- Python 3.10 or newer with `gurobipy` and a Gurobi licence, for the MILP search.
+- Python 3.10 or newer with `gurobipy` for the MILP search.
 - Node.js v24.19.0, for the experiment.
 
 ## Run the relation search
