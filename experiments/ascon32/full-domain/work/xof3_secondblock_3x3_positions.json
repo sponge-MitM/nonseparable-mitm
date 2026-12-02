@@ -1,0 +1,16 @@
+{
+  "rounds": 3,
+  "width": 32,
+  "red": [
+    0,
+    1,
+    2
+  ],
+  "blue": [
+    6,
+    17,
+    19
+  ],
+  "sum_delta_r": 0.0,
+  "sum_delta_b": 0
+}

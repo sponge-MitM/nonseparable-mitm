@@ -1,0 +1,15 @@
+{"type":"attempt","q":5440970,"target":"0x11111111","method":3,"first":null,"assignments":67108864,"candidates":536885248,"fullChecks":536885248,"elapsedMs":144519.47139999998}
+{"type":"attempt","q":6349,"target":"0x11111111","method":3,"first":null,"assignments":67108864,"candidates":536870912,"fullChecks":536870912,"elapsedMs":150614.6312}
+{"type":"attempt","q":6508,"target":"0x11111111","method":3,"first":null,"assignments":67108864,"candidates":536879104,"fullChecks":536879104,"elapsedMs":152476.3323}
+{"type":"attempt","q":7100,"target":"0x11111111","method":3,"first":{"grayIndex":19405081,"m":"0x3189c052","output":"0x11111111"},"assignments":19405082,"candidates":153736247,"fullChecks":153736247,"elapsedMs":43635.03100000002}
+{"type":"target","target":"0x11111111","tried":4,"totalMs":491245.4659}
+{"type":"attempt","q":5440970,"target":"0x22222222","method":3,"first":null,"assignments":67108864,"candidates":536885248,"fullChecks":536885248,"elapsedMs":152028.80909999995}
+{"type":"attempt","q":6349,"target":"0x22222222","method":3,"first":{"grayIndex":24610091,"m":"0xdb4a47ba","output":"0x22222222"},"assignments":24610092,"candidates":196884772,"fullChecks":196884772,"elapsedMs":55006.93579999998}
+{"type":"target","target":"0x22222222","tried":2,"totalMs":207035.74489999993}
+{"type":"attempt","q":5440970,"target":"0x33333333","method":3,"first":{"grayIndex":5629159,"m":"0x1e727ea8","output":"0x33333333"},"assignments":5629160,"candidates":45038909,"fullChecks":45038909,"elapsedMs":12730.716500000097}
+{"type":"target","target":"0x33333333","tried":1,"totalMs":12730.716500000097}
+{"type":"attempt","q":5440970,"target":"0x44444444","method":3,"first":{"grayIndex":242079,"m":"0x9f98b700","output":"0x44444444"},"assignments":242080,"candidates":1935869,"fullChecks":1935869,"elapsedMs":554.2523999999976}
+{"type":"target","target":"0x44444444","tried":1,"totalMs":554.2523999999976}
+{"type":"attempt","q":5440970,"target":"0x55555555","method":3,"first":{"grayIndex":17785812,"m":"0x46bc6bc2","output":"0x55555555"},"assignments":17785813,"candidates":142283981,"fullChecks":142283981,"elapsedMs":39883.55700000003}
+{"type":"target","target":"0x55555555","tried":1,"totalMs":39883.55700000003}
+{"type":"summary","targets":5,"meanMs":150289.94734}

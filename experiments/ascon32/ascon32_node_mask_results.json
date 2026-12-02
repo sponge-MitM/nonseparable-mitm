@@ -1,0 +1,349 @@
+{
+  "node": "v24.19.0",
+  "avg": {
+    "0": 26963.18002,
+    "3": 3812.2344100000014,
+    "5": 1556.9822200000035
+  },
+  "ratio": 0.408417230565841,
+  "rounds": [
+    {
+      "runs": [
+        {
+          "mode": 0,
+          "target": "0x04c0194b",
+          "checks": 1136410642,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 19242.4282
+        },
+        {
+          "mode": 3,
+          "target": "0x04c0194b",
+          "checks": 142043747,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 3319.0295000000006,
+          "accepted": null
+        },
+        {
+          "mode": 5,
+          "target": "0x04c0194b",
+          "checks": 35504873,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 1261.0809999999983,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x20969522",
+          "checks": 44297796,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 990.5573000000004,
+          "accepted": null
+        },
+        {
+          "mode": 5,
+          "target": "0x20969522",
+          "checks": 11055270,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 397.8123000000014,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0x20969522",
+          "checks": 354308323,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 6294.8937000000005
+        },
+        {
+          "mode": 5,
+          "target": "0xb8f06bcd",
+          "checks": 81169795,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 2754.640800000001,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0xb8f06bcd",
+          "checks": 2596811294,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 47848.3313
+        },
+        {
+          "mode": 3,
+          "target": "0xb8f06bcd",
+          "checks": 324539136,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 6954.498999999996,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0x9d789003",
+          "checks": 2677446265,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 51132.26569999999
+        },
+        {
+          "mode": 3,
+          "target": "0x9d789003",
+          "checks": 334702026,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 7063.816300000006,
+          "accepted": null
+        },
+        {
+          "mode": 5,
+          "target": "0x9d789003",
+          "checks": 83712398,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 2906.720000000001,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x379629b4",
+          "checks": 43862602,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 962.5560000000114,
+          "accepted": null
+        },
+        {
+          "mode": 5,
+          "target": "0x379629b4",
+          "checks": 10959549,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 416.4328000000096,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0x379629b4",
+          "checks": 350806865,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 6493.9598000000115
+        }
+      ],
+      "avg": {
+        "0": 26202.37574,
+        "3": 3858.091620000003,
+        "5": 1547.3373800000022
+      }
+    },
+    {
+      "runs": [
+        {
+          "mode": 5,
+          "target": "0x04c0194b",
+          "checks": 35504873,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 1238.2718999999925,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x04c0194b",
+          "checks": 142043747,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 2997.911299999978,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0x04c0194b",
+          "checks": 1136410642,
+          "first": {
+            "m1": "0x4043b582",
+            "grayIndex": 2219552
+          },
+          "ms": 21198.067500000005
+        },
+        {
+          "mode": 0,
+          "target": "0x20969522",
+          "checks": 354308323,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 6531.786800000002
+        },
+        {
+          "mode": 5,
+          "target": "0x20969522",
+          "checks": 11055270,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 403.7133000000031,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x20969522",
+          "checks": 44297796,
+          "first": {
+            "m1": "0x8645e328",
+            "grayIndex": 692008
+          },
+          "ms": 965.1203999999852,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0xb8f06bcd",
+          "checks": 324539136,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 6827.482100000023,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0xb8f06bcd",
+          "checks": 2596811294,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 49637.228
+        },
+        {
+          "mode": 5,
+          "target": "0xb8f06bcd",
+          "checks": 81169795,
+          "first": {
+            "m1": "0x65928c99",
+            "grayIndex": 5071897
+          },
+          "ms": 2891.891399999993,
+          "accepted": null
+        },
+        {
+          "mode": 5,
+          "target": "0x9d789003",
+          "checks": 83712398,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 2892.4112000000023,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x9d789003",
+          "checks": 334702026,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 7090.847299999994,
+          "accepted": null
+        },
+        {
+          "mode": 0,
+          "target": "0x9d789003",
+          "checks": 2677446265,
+          "first": {
+            "m1": "0xb43765b9",
+            "grayIndex": 5229387
+          },
+          "ms": 55108.83049999998
+        },
+        {
+          "mode": 0,
+          "target": "0x379629b4",
+          "checks": 350806865,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 6144.008700000006
+        },
+        {
+          "mode": 5,
+          "target": "0x379629b4",
+          "checks": 10959549,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 406.8475000000326,
+          "accepted": null
+        },
+        {
+          "mode": 3,
+          "target": "0x379629b4",
+          "checks": 43862602,
+          "first": {
+            "m1": "0xa1629c68",
+            "grayIndex": 685169
+          },
+          "ms": 950.5249000000185,
+          "accepted": null
+        }
+      ],
+      "avg": {
+        "0": 27723.9843,
+        "3": 3766.3772,
+        "5": 1566.6270600000048
+      }
+    }
+  ]
+}

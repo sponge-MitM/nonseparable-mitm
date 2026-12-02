@@ -1,0 +1,53 @@
+{
+  "start": 0,
+  "end": 67108864,
+  "prefixes": 67108864,
+  "eligible": 4,
+  "seconds": 25.386166499999998,
+  "eligibleSamples": [
+    {
+      "q": 5440970,
+      "m0": "0x61897aaa",
+      "state": [
+        "0x79cf5fc",
+        "0xde3433d9",
+        "0x37bcbc83",
+        "0x53d40013",
+        "0xa4475669"
+      ]
+    },
+    {
+      "q": 34304188,
+      "m0": "0x1295cdfc",
+      "state": [
+        "0x1a9bb9d2",
+        "0xfaf7abdb",
+        "0xdb57ac34",
+        "0x4e1143de",
+        "0xb1cea8ab"
+      ]
+    },
+    {
+      "q": 35814014,
+      "m0": "0xdace3f1e",
+      "state": [
+        "0xa77b2c4f",
+        "0xfe75274e",
+        "0xb1b6076a",
+        "0xd51102ea",
+        "0x72cac99f"
+      ]
+    },
+    {
+      "q": 41569331,
+      "m0": "0x5d87ca43",
+      "state": [
+        "0x119f35d2",
+        "0xcefcb7ce",
+        "0x8aec1601",
+        "0xc1b619cb",
+        "0x7665f7bd"
+      ]
+    }
+  ]
+}
